@@ -1,5 +1,5 @@
 # basic
-setuptools==40.0.0
-wheel==0.31.1
-pip~=9.0.1
+setuptools==78.1.1
+wheel==0.38.1
+pip~=25.3.0
 

@@ -40,7 +40,7 @@ DEPENDENCIES = [
     'urllib3[secure]>=1.18',
     'xmltodict',
     'fabric>=2.4',
-    'cryptography<2.5',
+    'cryptography<46.1',
     'pyOpenSSL',
     'six',
     'vsts-cd-manager<1.1.0',
