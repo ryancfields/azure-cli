@@ -32,7 +32,7 @@ CLASSIFIERS = [
 DEPENDENCIES = [
     'azure-cli-core',
     'azure-mgmt-storage==3.1.1',
-    'azure-storage-blob==1.3.1',
+    'azure-storage-blob==12.13.0',
     'azure-mgmt-containerregistry==2.7.0',
 ]
 

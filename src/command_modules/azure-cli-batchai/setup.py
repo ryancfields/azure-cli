@@ -33,7 +33,7 @@ CLASSIFIERS = [
 DEPENDENCIES = [
     'azure-mgmt-storage==3.1.1',
     'azure-mgmt-batchai==2.0.0',
-    'azure-storage-blob==1.3.1',
+    'azure-storage-blob==12.13.0',
     'azure-cli-core',
     'mock>=2.0.0',
     'sshtunnel'
